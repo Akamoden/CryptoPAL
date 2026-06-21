@@ -1,0 +1,12 @@
+[package]
+name = "cryptopal-cli"
+version.workspace = true
+edition.workspace = true
+
+[[bin]]
+name = "cryptopal"
+path = "src/main.rs"
+
+[dependencies]
+cryptopal-core = { path = "../cryptopal-core" }
+rand = "0.10.0"

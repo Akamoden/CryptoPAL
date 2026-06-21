@@ -1,0 +1,21 @@
+[build-system]
+requires = ["maturin>=1.4,<2.0"]
+build-backend = "maturin"
+
+[project]
+name = "cryptopal"
+version = "0.1.0"
+requires-python = ">=3.10"
+description = "CryptoPAL — cryptanalysis engine (Python bindings)"
+classifiers = [
+    "Programming Language :: Rust",
+    "Programming Language :: Python :: Implementation :: CPython",
+]
+
+[project.optional-dependencies]
+ui = ["streamlit>=1.30"]
+
+[tool.maturin]
+features = ["pyo3/extension-module"]
+python-source = "python"
+module-name = "cryptopal._cryptopal"

@@ -1,0 +1,13 @@
+streamlit>=1.30
+
+# Install the Rust extension first (from crates/cryptopal-py):
+#   maturin build --release
+#   pip install ..\..\target\wheels\cryptopal-*.whl
+#
+# Then from repo root:
+#   pip install -r requirements-ui.txt
+#   streamlit run streamlit_app.py
+#
+# Or from crates/cryptopal-py (same files live there too):
+#   pip install -r requirements-ui.txt
+#   streamlit run streamlit_app.py
