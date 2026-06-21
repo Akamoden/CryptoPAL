@@ -70,4 +70,4 @@ crates/
 
 ## License
 
-No license file yet — treat as personal learning code unless otherwise noted.
+Apache License 2.0 — see [LICENSE](LICENSE).
